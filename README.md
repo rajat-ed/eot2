@@ -69,29 +69,3 @@ docs/SCIENCE.md         eras, organisms, sources and known simplifications
 docs/ARCHITECTURE.md    how the code works, for developers
 ```
 
-## Publishing on GitHub Pages
-
-1. Create a repository and upload these files, keeping `index.html` and the `css`, `js` and `vendor` folders at the top level.
-2. Go to **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, then branch `main` and folder `/ (root)`.
-3. After a minute, the app is live at `https://<your-username>.github.io/<repository-name>/`.
-
-## Requirements
-
-- A current browser with WebGL 2: Safari 16.4 or newer (iPhone and Mac), Chrome, Edge or Firefox.
-- Optional internet connection, used for Wikipedia pictures.
-- Recommended: headphones for the sound design, and landscape orientation on phones.
-
-On slower devices, open **Help → Quality → Low**. "Auto" lowers the detail by itself if the frame rate drops.
-
-## Privacy
-
-- No accounts, no analytics and no tracking.
-- Progress (XP, discoveries, streak) and settings (quality, sound, volume, reduced motion) are stored only in the browser's `localStorage`, under keys starting with `eot-`.
-- The only network requests are:
-  - Picture lookups from the Wikipedia REST API and Wikimedia Commons.
-
-## Licence
-
-*Choose a licence before publishing.* For an educational project, a common choice is MIT for the code and CC BY 4.0 for the written content. Add it as a `LICENSE` file.
-
-Third-party parts keep their own licences; see [docs/CREDITS.md](docs/CREDITS.md).
